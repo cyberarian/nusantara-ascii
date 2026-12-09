@@ -6,7 +6,11 @@ An animation of the Indonesian archipelago drawn entirely in text characters, ti
 
 Live page: https://claude.ai/artifact/82pASZ3NEjQdtzwEXRwCKX
 
-Video: [Nusantara in ASCII.mp4](Nusantara%20in%20ASCII.mp4) — a recording of the full sequence with the song.
+## Preview
+
+[![Preview of the animation: ASCII globe, unrolled map and island tour](preview.gif)](Nusantara%20in%20ASCII.mp4)
+
+The GIF plays a sped-up preview without sound. Click it to open the full video with the song (`Nusantara in ASCII.mp4`, 1:45).
 
 ## What it shows
 
@@ -73,7 +77,11 @@ Animasi kepulauan Indonesia yang digambar sepenuhnya dengan karakter teks, disel
 
 Halaman langsung: https://claude.ai/artifact/82pASZ3NEjQdtzwEXRwCKX
 
-Video: [Nusantara in ASCII.mp4](Nusantara%20in%20ASCII.mp4) — rekaman seluruh urutan dengan lagunya.
+## Pratinjau
+
+[![Pratinjau animasi: bola dunia ASCII, peta yang membentang, dan tur pulau](preview.gif)](Nusantara%20in%20ASCII.mp4)
+
+GIF di atas memutar pratinjau yang dipercepat tanpa suara. Klik untuk membuka video lengkap dengan lagunya (`Nusantara in ASCII.mp4`, 1:45).
 
 ## Apa yang ditampilkan
 
