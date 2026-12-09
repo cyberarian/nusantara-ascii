@@ -4,8 +4,6 @@
 
 An animation of the Indonesian archipelago drawn entirely in text characters, timed to the song "Dari Sabang Sampai Merauke".
 
-Live page: https://claude.ai/artifact/82pASZ3NEjQdtzwEXRwCKX
-
 ## Preview
 
 [![Preview of the animation: ASCII globe, unrolled map and island tour](preview.gif)](Nusantara%20in%20ASCII.mp4)
@@ -74,8 +72,6 @@ If your device is set to reduce motion, the page starts paused.
 [English](#nusantara-in-ascii) | **Bahasa Indonesia**
 
 Animasi kepulauan Indonesia yang digambar sepenuhnya dengan karakter teks, diselaraskan dengan lagu "Dari Sabang Sampai Merauke".
-
-Halaman langsung: https://claude.ai/artifact/82pASZ3NEjQdtzwEXRwCKX
 
 ## Pratinjau
 
