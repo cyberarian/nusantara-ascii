@@ -6,6 +6,8 @@ An animation of the Indonesian archipelago drawn entirely in text characters, ti
 
 Live page: https://claude.ai/artifact/82pASZ3NEjQdtzwEXRwCKX
 
+Video: [Nusantara in ASCII.mp4](Nusantara%20in%20ASCII.mp4) — a recording of the full sequence with the song.
+
 ## What it shows
 
 1. **Globe.** A spinning ASCII globe turns to face Indonesia.
@@ -70,6 +72,8 @@ If your device is set to reduce motion, the page starts paused.
 Animasi kepulauan Indonesia yang digambar sepenuhnya dengan karakter teks, diselaraskan dengan lagu "Dari Sabang Sampai Merauke".
 
 Halaman langsung: https://claude.ai/artifact/82pASZ3NEjQdtzwEXRwCKX
+
+Video: [Nusantara in ASCII.mp4](Nusantara%20in%20ASCII.mp4) — rekaman seluruh urutan dengan lagunya.
 
 ## Apa yang ditampilkan
 
